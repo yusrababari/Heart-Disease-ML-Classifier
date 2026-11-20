@@ -1,26 +1,20 @@
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
-
-/* ------------------------------------------------------------ tokens
-   Replace your existing :root block with this one. The legacy names at
-   the bottom keep any other stylesheet that still references them working. */
-
 :root {
-  --bg: #0f1218;
-  --bg-mid: #161b24;
-  --surface: #171c26;
-  --surface-raised: #1d2430;
+  --bg: #ffffff;
+  --bg-mid: #ffffff;
+  --surface: #ffffff;
+  --surface-raised: #f8fafc;
 
-  --border: #2a3240;
-  --border-strong: #3c4759;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
 
-  --text: #e8ebf0;
-  --text-muted: #a3adbd;
-  --text-dim: #78839a;
+  --text: #1e293b;
+  --text-muted: #475569;
+  --text-dim: #64748b;
 
-  --accent: #3b82f6;
-  --accent-hover: #2f6fdb;
-  --accent-soft: rgba(59, 130, 246, 0.14);
-  --accent-ring: rgba(59, 130, 246, 0.35);
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-soft: rgba(37, 99, 235, 0.1);
+  --accent-ring: rgba(37, 99, 235, 0.25);
 
   --danger: #ef6b6b;
   --danger-soft: rgba(239, 107, 107, 0.1);
@@ -31,8 +25,8 @@
   --radius-md: 6px;
   --radius-lg: 8px;
 
-  --font-body: 'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif;
-  --font-display: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-body: 'Poppins', 'Segoe UI', Helvetica, Arial, sans-serif;
+  --font-display: 'Poppins', 'Segoe UI', Helvetica, Arial, sans-serif;
 
   --shadow: none;
 
@@ -69,7 +63,7 @@ select {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(15, 18, 24, 0.9);
+  background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
@@ -152,8 +146,8 @@ select {
   display: flex;
   flex-direction: column;
   background: var(--bg-mid);
-  border: 1px solid var(--border-strong);
-  border-radius: var(--radius-lg);
+  border: 0;
+  border-radius: 0;
   overflow: hidden;
 }
 
@@ -284,7 +278,7 @@ select {
 select.field-input {
   cursor: pointer;
   appearance: none;
-  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23a3adbd' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23475569' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 12px center;
   padding-right: 36px;
@@ -493,7 +487,7 @@ select.field-input option {
   justify-content: space-between;
   gap: 16px;
   padding: 20px 24px;
-  border-bottom: 1px solid var(--border);
+  border-bottom: 0;
 }
 
 .panel-title {
@@ -559,15 +553,10 @@ select.field-input option {
 
 .graph-card {
   margin: 0;
-  border-radius: var(--radius-md);
+  border-radius: 0;
   overflow: hidden;
-  border: 1px solid var(--border);
-  background: var(--surface);
-  transition: border-color 0.15s ease;
-}
-
-.graph-card:hover {
-  border-color: var(--border-strong);
+  border: 0;
+  background: var(--bg);
 }
 
 .graph-card img {
@@ -582,7 +571,6 @@ select.field-input option {
   font-size: 13.5px;
   font-weight: 500;
   color: var(--text);
-  border-top: 1px solid var(--border);
 }
 
 /* -------------------------------------------------------- responsive */
