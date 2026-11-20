@@ -131,23 +131,23 @@ select {
   max-width: 1480px;
   margin: 0 auto;
   padding: 0 24px;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(300px, 34vw, 520px);
-  gap: 28px;
-  align-items: start;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
 }
 
 .main {
   min-width: 0;
+  width: 100%;
   padding: 44px 0 72px;
 }
 
 /* ------------------------------------------------------- graphs panel */
 
 .graphs-panel {
-  position: sticky;
-  top: 85px;
-  height: calc(100svh - 109px);
+  position: static;
+  width: 100%;
+  height: 420px;
   margin: 24px 0;
   display: flex;
   flex-direction: column;
@@ -553,7 +553,7 @@ select.field-input option {
 
 .graph-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
 }
 
@@ -589,7 +589,6 @@ select.field-input option {
 
 @media (max-width: 800px) {
   .layout {
-    grid-template-columns: minmax(0, 1fr);
     gap: 0;
   }
 
@@ -598,6 +597,10 @@ select.field-input option {
     height: auto;
     max-height: none;
     margin: 0 0 40px;
+  }
+
+  .graph-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
