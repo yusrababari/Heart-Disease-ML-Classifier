@@ -378,7 +378,7 @@ function App() {
           <div className="hero-copy">
             <h2 className="hero-title">Assess your heart health</h2>
             <p className="hero-subtitle">
-              Fill in the details below and our machine learning model will estimate your risk of heart disease.
+              Fill in your details below and the machine learning model will estimate your risk of heart disease.
             </p>
           </div>
 
