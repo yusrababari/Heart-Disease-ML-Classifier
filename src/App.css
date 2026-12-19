@@ -1,5 +1,5 @@
 :root {
-  --bg: #e9e3ed;
+  --bg: #af8ea6;
   --bg-mid: #e3dce8;
   --surface: #fbf8fc;
   --surface-raised: #f5eff8;
@@ -64,7 +64,7 @@ select {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(249, 246, 251, 0.96);
+  background: linear-gradient(100deg, #fff 0%, var(--bg) 100%);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid rgba(207, 44, 125, 0.42);

@@ -339,7 +339,7 @@ function App() {
   const [result, setResult] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
-  const [backgroundColor, setBackgroundColor] = useState('#e9e3ed');
+  const [backgroundColor, setBackgroundColor] = useState('#af8ea6');
 
   const handleChange = (e) => {
     const { name, value } = e.target;
