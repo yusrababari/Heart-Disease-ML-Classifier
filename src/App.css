@@ -1,5 +1,5 @@
 :root {
-  --bg: #f2edf3;
+  --bg: #e6dce9;
   --bg-mid: #e3dce8;
   --surface: #fbf8fc;
   --surface-raised: #f5eff8;
@@ -45,7 +45,7 @@
   min-height: 100svh;
   display: flex;
   flex-direction: column;
-  background: var(--bg);
+  background: linear-gradient(135deg, #e0d4e4 0%, #ece5ef 52%, #d9cbdc 100%);
   color: var(--text);
   font-family: var(--font-body);
   font-size: 15px;
@@ -109,32 +109,6 @@ select {
   font-size: 12.5px;
   color: var(--text-dim);
 }
-
-.theme-picker {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  color: var(--text-muted);
-  font-size: 12px;
-  cursor: pointer;
-}
-
-.theme-picker input {
-  width: 38px;
-  height: 34px;
-  padding: 3px;
-  border: 1px solid var(--border-strong);
-  border-radius: var(--radius-sm);
-  background: var(--surface);
-  cursor: pointer;
-}
-
-.theme-picker input:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
-}
-
-
 
 .primary-button:focus-visible,
 .ghost-button:focus-visible {
