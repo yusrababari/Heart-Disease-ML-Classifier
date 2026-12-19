@@ -372,8 +372,6 @@ function App() {
       </header>
 
       <div className="layout">
-        <GraphsPanel />
-
         <main className="main">
           <div className="hero-copy">
             <h2 className="hero-title">Assess your heart health</h2>
@@ -425,6 +423,8 @@ function App() {
 
           {result && <ResultCard result={result} />}
         </main>
+
+        <GraphsPanel />
       </div>
 
       <footer className="footer">

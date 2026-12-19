@@ -141,8 +141,8 @@ select {
 .graphs-panel {
   position: static;
   width: 100%;
-  height: 420px;
-  margin: 24px 0;
+  height: auto;
+  margin: 0 0 72px;
   display: flex;
   flex-direction: column;
   background: var(--bg-mid);
@@ -508,7 +508,7 @@ select.field-input option {
 
 .panel-body {
   flex: 1;
-  overflow-y: auto;
+  overflow: visible;
   padding: 24px;
 }
 
