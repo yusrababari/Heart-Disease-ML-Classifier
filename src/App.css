@@ -1,21 +1,21 @@
 :root {
-  --bg: #160f1d;
-  --bg-mid: #1d1425;
-  --surface: #24172d;
-  --surface-raised: #2a1b34;
+  --bg: #08070b;
+  --bg-mid: #0e0a12;
+  --surface: #120d16;
+  --surface-raised: #19111b;
 
-  --border: #49304f;
-  --border-strong: #69406c;
+  --border: #462039;
+  --border-strong: #713054;
 
-  --text: #f6edf7;
-  --text-muted: #d0bad2;
-  --text-dim: #aa91ad;
+  --text: #f6edf4;
+  --text-muted: #d4bfd0;
+  --text-dim: #a88fa4;
 
-  --accent: #f044a6;
-  --accent-hover: #ff63bd;
-  --accent-soft: rgba(240, 68, 166, 0.14);
-  --accent-ring: rgba(240, 68, 166, 0.3);
-  --accent-cyan: #62d9f5;
+  --accent: #ff3e9f;
+  --accent-hover: #ff68b4;
+  --accent-soft: rgba(255, 62, 159, 0.12);
+  --accent-ring: rgba(255, 62, 159, 0.28);
+  --accent-cyan: #79c8e8;
 
   --danger: #ff738f;
   --danger-soft: rgba(255, 115, 143, 0.13);
@@ -26,18 +26,18 @@
   --radius-md: 6px;
   --radius-lg: 8px;
 
-  --font-body: 'Poppins', 'Segoe UI', Helvetica, Arial, sans-serif;
-  --font-display: 'Poppins', 'Segoe UI', Helvetica, Arial, sans-serif;
+  --font-body: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  --font-display: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
 
-  --shadow: 0 18px 48px rgba(8, 4, 12, 0.28);
+  --shadow: 0 12px 30px rgba(0, 0, 0, 0.24);
 
   /* legacy aliases */
   --gradient: var(--accent);
   --gradient-pink: var(--danger);
   --glass: var(--surface);
   --glass-strong: var(--surface-raised);
-  --purple: var(--accent);
-  --purple-bright: var(--accent);
+  --purple: #a94d82;
+  --purple-bright: #dc5a9e;
 }
 
 .app {
@@ -45,10 +45,7 @@
   min-height: 100svh;
   display: flex;
   flex-direction: column;
-  background:
-    radial-gradient(ellipse at 12% 4%, rgba(116, 48, 116, 0.2), transparent 34rem),
-    radial-gradient(ellipse at 92% 18%, rgba(48, 111, 145, 0.12), transparent 30rem),
-    var(--bg);
+  background: var(--bg);
   color: var(--text);
   font-family: var(--font-body);
   font-size: 15px;
@@ -67,10 +64,10 @@ select {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(22, 15, 29, 0.9);
+  background: rgba(8, 7, 11, 0.96);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(240, 68, 166, 0.28);
+  border-bottom: 1px solid rgba(255, 62, 159, 0.58);
 }
 
 .header-content {
@@ -95,9 +92,8 @@ select {
   width: 40px;
   height: 40px;
   border-radius: var(--radius-sm);
-  background: linear-gradient(135deg, #fb4bac, #9f58ed);
+  background: var(--accent);
   color: #fff;
-  box-shadow: 0 0 22px rgba(240, 68, 166, 0.28);
 }
 
 .brand-title {
@@ -187,17 +183,15 @@ select {
 }
 
 .section {
-  background: linear-gradient(145deg, rgba(47, 29, 56, 0.92), rgba(34, 22, 43, 0.96));
-  border: 1px solid rgba(183, 91, 177, 0.3);
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
   border-radius: 12px;
   padding: 22px;
-  box-shadow: 0 12px 30px rgba(8, 4, 12, 0.2);
-  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+  transition: border-color 0.18s ease;
 }
 
 .section:hover {
-  border-color: rgba(240, 68, 166, 0.48);
-  box-shadow: 0 14px 34px rgba(8, 4, 12, 0.28), 0 0 24px rgba(240, 68, 166, 0.06);
+  border-color: var(--accent);
 }
 
 .section-head {
@@ -248,8 +242,8 @@ select {
   z-index: 30;
   padding: 9px 11px;
   border-radius: var(--radius-sm);
-  background: #38213f;
-  border: 1px solid rgba(240, 68, 166, 0.4);
+  background: #1d111b;
+  border: 1px solid var(--border-strong);
   color: #fff;
   box-shadow: 0 10px 24px rgba(8, 4, 12, 0.35);
   font-size: 12px;
@@ -289,8 +283,8 @@ select {
   padding: 10px 12px;
   font-size: 15px;
   color: var(--text);
-  background: rgba(20, 13, 27, 0.78);
-  border: 1px solid #52375a;
+  background: #0c0a0f;
+  border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   outline: none;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
@@ -301,7 +295,7 @@ select {
 }
 
 .field-input:hover {
-  border-color: #9b4b8d;
+  border-color: var(--accent);
 }
 
 .field-input:focus {
@@ -357,19 +351,16 @@ select.field-input option {
   padding: 11px 28px;
   border: none;
   border-radius: var(--radius-sm);
-  background: linear-gradient(110deg, #f044a6, #a64de0);
-  color: #fff;
+  background: var(--accent);
+  color: #210b18;
   font-size: 15px;
   font-weight: 600;
   cursor: pointer;
-  box-shadow: 0 8px 22px rgba(188, 54, 158, 0.2);
-  transition: background 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  transition: background 0.15s ease;
 }
 
 .primary-button:hover:not(:disabled) {
-  background: linear-gradient(110deg, #ff63bd, #bd69f0);
-  box-shadow: 0 10px 28px rgba(219, 65, 177, 0.3);
-  transform: translateY(-1px);
+  background: var(--accent-hover);
 }
 
 .primary-button:disabled {
@@ -408,19 +399,19 @@ select.field-input option {
   padding: 24px 26px;
   border-radius: var(--radius-lg);
   border: 1px solid var(--border);
-  background: linear-gradient(145deg, #2a1b34, #211629);
+  background: var(--surface);
   box-shadow: var(--shadow);
   animation: fade-in 0.25s ease;
 }
 
 .result-card.result-high {
   border-color: rgba(255, 115, 143, 0.5);
-  background: linear-gradient(120deg, rgba(106, 34, 72, 0.38), transparent 65%), #24172d;
+  background: #211019;
 }
 
 .result-card.result-low {
   border-color: rgba(102, 223, 193, 0.45);
-  background: linear-gradient(120deg, rgba(27, 91, 83, 0.28), transparent 65%), #24172d;
+  background: #10201d;
 }
 
 .result-top {
@@ -487,7 +478,7 @@ select.field-input option {
 .gauge-fill {
   height: 100%;
   border-radius: 2px;
-  background: linear-gradient(90deg, #f044a6, #62d9f5);
+  background: var(--accent);
   transition: width 0.7s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -535,7 +526,7 @@ select.field-input option {
   justify-content: space-between;
   gap: 16px;
   padding: 20px 24px;
-  border-bottom: 1px solid rgba(240, 68, 166, 0.22);
+  border-bottom: 1px solid rgba(255, 62, 159, 0.48);
 }
 
 .panel-title {
@@ -605,7 +596,7 @@ select.field-input option {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 10px;
-  box-shadow: 0 12px 28px rgba(8, 4, 12, 0.2);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
 .graph-card img {
