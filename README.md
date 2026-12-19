@@ -1,11 +1,18 @@
 # Heart Disease ML Classifier
 
 HeartScope — a heart disease risk predictor with a purple-themed React UI and a FastAPI + LightGBM backend. Deploys as a **single Vercel project**: the Vite frontend is served as static files and the FastAPI app runs as a Python serverless function.
-<img width="1892" height="932" alt="image" src="<img width="731" height="427" alt="image" src="https://github.com/user-attachments/assets/42ccec20-ffa6-426e-95f6-b0574be6b854" />
-<img width="1892" height="932" alt="image" src="<img width="731" height="427" alt="image" src="<img width="715" height="416" alt="image" src="https://github.com/user-attachments/assets/158cf0ff-9ce6-4389-a114-fd2b3828c54a" />
-" />
 
-" />
+### HeartScope Dashboard
+
+![HeartScope Dashboard](https://github.com/user-attachments/assets/42ccec20-ffa6-426e-95f6-b0574be6b854)
+
+### Heart Disease Prediction Interface
+
+![Heart Disease Prediction Interface](https://github.com/user-attachments/assets/158cf0ff-9ce6-4389-a114-fd2b3828c54a)
+
+## Tech Stack
+
+- **Frontend:** React + Vite
 
 ## Features
 
