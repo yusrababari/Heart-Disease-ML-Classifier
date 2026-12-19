@@ -1,24 +1,24 @@
 :root {
-  --bg-deep: #08070b;
-  --bg-mid: #0e0a12;
-  --bg-soft: #19111b;
-  --glass: #120d16;
-  --glass-strong: #19111b;
-  --border: #462039;
-  --border-strong: #713054;
-  --text: #f6edf4;
-  --text-muted: #d4bfd0;
-  --text-dim: #a88fa4;
-  --pink: #ff3e9f;
-  --pink-bright: #ff68b4;
-  --pink-deep: #d92e84;
-  --rose: #ff3e9f;
-  --blush: rgba(255, 62, 159, 0.12);
-  --gradient: #ff3e9f;
-  --gradient-pink: #d92e84;
-  --low: #66dfc1;
-  --high: #ff738f;
-  --shadow: 0 18px 48px rgba(8, 4, 12, 0.28);
+  --bg-deep: #e9e3ed;
+  --bg-mid: #e3dce8;
+  --bg-soft: #f5eff8;
+  --glass: #fbf8fc;
+  --glass-strong: #f5eff8;
+  --border: #d7cbdc;
+  --border-strong: #b7a6bf;
+  --text: #2b2430;
+  --text-muted: #514657;
+  --text-dim: #716579;
+  --pink: #cf2c7d;
+  --pink-bright: #e94d98;
+  --pink-deep: #b5226c;
+  --rose: #cf2c7d;
+  --blush: rgba(207, 44, 125, 0.1);
+  --gradient: #cf2c7d;
+  --gradient-pink: #b5226c;
+  --low: #21866c;
+  --high: #c83d5d;
+  --shadow: 0 12px 30px rgba(44, 30, 52, 0.12);
   --sans: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
   --purple: #a94d82;
   --purple-bright: #dc5a9e;
@@ -30,7 +30,7 @@ body {
   line-height: 1.5;
   color: var(--text);
   background: var(--bg-deep);
-  color-scheme: dark;
+  color-scheme: light;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -72,7 +72,7 @@ select {
 }
 
 ::selection {
-  background: rgba(255, 62, 159, 0.3);
+  background: rgba(207, 44, 125, 0.22);
 }
 
 ::-webkit-scrollbar {
@@ -83,10 +83,10 @@ select {
   background: var(--bg-deep);
 }
 ::-webkit-scrollbar-thumb {
-  background: #713054;
+  background: #b7a6bf;
   border-radius: 8px;
   border: 2px solid var(--bg-deep);
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #d92e84;
+  background: #cf2c7d;
 }

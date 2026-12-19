@@ -339,6 +339,7 @@ function App() {
   const [result, setResult] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
+  const [backgroundColor, setBackgroundColor] = useState('#e9e3ed');
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -367,7 +368,7 @@ function App() {
   };
 
   return (
-    <div className="app">
+    <div className="app" style={{ '--bg': backgroundColor }}>
       <header className="header">
         <div className="header-content">
           <div className="brand">
@@ -379,6 +380,16 @@ function App() {
               <p className="brand-subtitle">Intelligent heart disease risk predictor</p>
             </div>
           </div>
+          <label className="theme-picker" htmlFor="background-color">
+            <span>Page color</span>
+            <input
+              id="background-color"
+              type="color"
+              value={backgroundColor}
+              onChange={(event) => setBackgroundColor(event.target.value)}
+              aria-label="Choose page background color"
+            />
+          </label>
         </div>
       </header>
 
