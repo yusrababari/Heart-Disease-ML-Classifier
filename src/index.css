@@ -1,27 +1,27 @@
 :root {
-  --bg-deep: #ffffff;
-  --bg-mid: #ffffff;
-  --bg-soft: #f8fafc;
-  --glass: #ffffff;
-  --glass-strong: #ffffff;
-  --border: #e2e8f0;
-  --border-strong: #cbd5e1;
-  --text: #1e293b;
-  --text-muted: #475569;
-  --text-dim: #64748b;
-  --pink: #2563eb;
-  --pink-bright: #3b82f6;
-  --pink-deep: #1d4ed8;
-  --rose: #2563eb;
-  --blush: #eff6ff;
-  --gradient: #2563eb;
-  --gradient-pink: #1d4ed8;
-  --low: #5ebc8c;
-  --high: #dc2626;
-  --shadow: none;
+  --bg-deep: #160f1d;
+  --bg-mid: #1d1425;
+  --bg-soft: #2a1b34;
+  --glass: #24172d;
+  --glass-strong: #2a1b34;
+  --border: #49304f;
+  --border-strong: #69406c;
+  --text: #f6edf7;
+  --text-muted: #d0bad2;
+  --text-dim: #aa91ad;
+  --pink: #f044a6;
+  --pink-bright: #ff63bd;
+  --pink-deep: #c8328b;
+  --rose: #f044a6;
+  --blush: rgba(240, 68, 166, 0.14);
+  --gradient: linear-gradient(110deg, #f044a6, #a64de0);
+  --gradient-pink: #a64de0;
+  --low: #66dfc1;
+  --high: #ff738f;
+  --shadow: 0 18px 48px rgba(8, 4, 12, 0.28);
   --sans: 'Poppins', 'Segoe UI', Roboto, sans-serif;
-  --purple: #2563eb;
-  --purple-bright: #3b82f6;
+  --purple: #a64de0;
+  --purple-bright: #c476f4;
 }
 
 body {
@@ -30,7 +30,7 @@ body {
   line-height: 1.5;
   color: var(--text);
   background: var(--bg-deep);
-  color-scheme: light;
+  color-scheme: dark;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -47,7 +47,7 @@ body {
 
 body {
   min-height: 100svh;
-  background: #ffffff;
+  background: var(--bg-deep);
   color: var(--text);
 }
 
@@ -72,7 +72,7 @@ select {
 }
 
 ::selection {
-  background: rgba(37, 99, 235, 0.18);
+  background: rgba(240, 68, 166, 0.3);
 }
 
 ::-webkit-scrollbar {
@@ -83,10 +83,10 @@ select {
   background: var(--bg-deep);
 }
 ::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
+  background: #69406c;
   border-radius: 8px;
-  border: 2px solid #ffffff;
+  border: 2px solid var(--bg-deep);
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
+  background: #a64de0;
 }
