@@ -1,5 +1,5 @@
 :root {
-  --bg-deep: #af8ea6;
+  --bg-deep: #f2edf3;
   --bg-mid: #e3dce8;
   --bg-soft: #f5eff8;
   --glass: #fbf8fc;
@@ -19,7 +19,7 @@
   --low: #21866c;
   --high: #c83d5d;
   --shadow: 0 12px 30px rgba(44, 30, 52, 0.12);
-  --sans: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --purple: #a94d82;
   --purple-bright: #dc5a9e;
 }

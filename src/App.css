@@ -1,5 +1,5 @@
 :root {
-  --bg: #af8ea6;
+  --bg: #f2edf3;
   --bg-mid: #e3dce8;
   --surface: #fbf8fc;
   --surface-raised: #f5eff8;
@@ -26,10 +26,10 @@
   --radius-md: 6px;
   --radius-lg: 8px;
 
-  --font-body: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
-  --font-display: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
 
-  --shadow: 0 12px 30px rgba(0, 0, 0, 0.24);
+  --shadow: 0 8px 24px rgba(44, 30, 52, 0.12);
 
   /* legacy aliases */
   --gradient: var(--accent);
