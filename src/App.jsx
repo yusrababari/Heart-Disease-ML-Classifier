@@ -12,9 +12,11 @@ const FORM_FIELDS = [
       {
         key: 'age', label: 'Age', type: 'number', placeholder: 'e.g. 56',
         min: 18, max: 100, hint: 'years',
+        description: 'Age is one of the main factors used to estimate heart disease risk.',
       },
       {
         key: 'sex', label: 'Sex', type: 'select', default: '1',
+        description: 'Select the biological sex used when the model was trained.',
         options: [
           { value: '1', label: 'Male' },
           { value: '0', label: 'Female' },
@@ -23,6 +25,7 @@ const FORM_FIELDS = [
       {
         key: 'weight', label: 'Weight', type: 'number', placeholder: 'e.g. 78',
         min: 30, max: 200, hint: 'kg',
+        description: 'Enter your current weight in kilograms.',
       },
     ],
   },
@@ -33,21 +36,26 @@ const FORM_FIELDS = [
       {
         key: 'trestbps', label: 'Resting Blood Pressure', type: 'number',
         placeholder: 'e.g. 130', min: 80, max: 220, hint: 'mm Hg',
+        description: 'Your systolic blood pressure measured while resting.',
       },
       {
         key: 'chol', label: 'Serum Cholesterol', type: 'number',
         placeholder: 'e.g. 240', min: 100, max: 500, hint: 'mg/dl',
+        description: 'Your total cholesterol level from a recent blood test.',
       },
       {
         key: 'thalach', label: 'Max Heart Rate', type: 'number',
         placeholder: 'e.g. 150', min: 60, max: 220, hint: 'achieved',
+        description: 'The highest heart rate reached during an exercise test.',
       },
       {
         key: 'oldpeak', label: 'ST Depression (Oldpeak)', type: 'number',
         placeholder: 'e.g. 1.2', min: 0, max: 7, step: '0.1',
+        description: 'ST depression induced by exercise, compared with rest.',
       },
       {
         key: 'ca', label: 'Major Vessels (0-3)', type: 'select', default: '0',
+        description: 'Number of major heart vessels visible by fluoroscopy.',
         options: [
           { value: '0', label: '0' },
           { value: '1', label: '1' },
@@ -57,6 +65,7 @@ const FORM_FIELDS = [
       },
       {
         key: 'cp', label: 'Chest Pain Type', type: 'select', default: '0',
+        description: 'The type of chest pain or discomfort you experience.',
         options: [
           { value: '0', label: 'Typical Angina' },
           { value: '1', label: 'Atypical Angina' },
@@ -66,6 +75,7 @@ const FORM_FIELDS = [
       },
       {
         key: 'restecg', label: 'Resting ECG', type: 'select', default: '0',
+        description: 'The result of an electrocardiogram performed while resting.',
         options: [
           { value: '0', label: 'Normal' },
           { value: '1', label: 'ST-T Abnormality' },
@@ -74,6 +84,7 @@ const FORM_FIELDS = [
       },
       {
         key: 'slope', label: 'ST Slope', type: 'select', default: '0',
+        description: 'The slope of the ST segment measured during peak exercise.',
         options: [
           { value: '0', label: 'Upsloping' },
           { value: '1', label: 'Flat' },
@@ -82,6 +93,7 @@ const FORM_FIELDS = [
       },
       {
         key: 'thal', label: 'Thalassemia', type: 'select', default: '0',
+        description: 'A blood flow test result that checks for thalassemia or defects.',
         options: [
           { value: '0', label: 'Normal' },
           { value: '1', label: 'Fixed Defect' },
@@ -90,14 +102,8 @@ const FORM_FIELDS = [
         ],
       },
       {
-        key: 'fbs', label: 'Fasting Blood Sugar > 120', type: 'select', default: '0',
-        options: [
-          { value: '0', label: 'No' },
-          { value: '1', label: 'Yes' },
-        ],
-      },
-      {
         key: 'exang', label: 'Exercise Induced Angina', type: 'select', default: '0',
+        description: 'Whether chest pain occurs during physical exercise.',
         options: [
           { value: '0', label: 'No' },
           { value: '1', label: 'Yes' },
@@ -111,6 +117,7 @@ const FORM_FIELDS = [
     fields: [
       {
         key: 'smoking', label: 'Smoking', type: 'select', default: '0',
+        description: 'Current smoking status, which affects cardiovascular risk.',
         options: [
           { value: '0', label: 'Non-Smoker' },
           { value: '1', label: 'Smoker' },
@@ -118,6 +125,7 @@ const FORM_FIELDS = [
       },
       {
         key: 'diabetes', label: 'Diabetes', type: 'select', default: '0',
+        description: 'Whether diabetes is currently present.',
         options: [
           { value: '0', label: 'No Diabetes' },
           { value: '1', label: 'Diabetic' },
@@ -151,7 +159,7 @@ function buildPayload(form) {
     diabetes: num(form.diabetes),
     trestbps: num(form.trestbps),
     chol: num(form.chol),
-    fbs: num(form.fbs),
+    fbs: 0,
     thalach: num(form.thalach),
     exang: num(form.exang),
     oldpeak: num(form.oldpeak),
@@ -188,7 +196,10 @@ function Field({ field, value, onChange }) {
   };
 
   return (
-    <div className="field">
+    <div
+      className="field"
+      data-tooltip={field.description || `Enter the ${field.label.toLowerCase()} used for this assessment.`}
+    >
       <label className="field-label" htmlFor={id}>
         {field.label}
         {field.hint && <span className="field-hint">{field.hint}</span>}

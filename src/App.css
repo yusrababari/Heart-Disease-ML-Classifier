@@ -182,16 +182,18 @@ select {
 }
 
 .section {
-  background: transparent;
-  border: none;
-  border-top: 1px solid var(--border-strong);
-  border-radius: 0;
-  padding: 24px 0 12px;
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
 }
 
 .section-head {
   display: block;
   margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
 }
 
 .section-marker {
@@ -222,6 +224,36 @@ select {
   display: flex;
   flex-direction: column;
   gap: 6px;
+  position: relative;
+  min-width: 0;
+}
+
+.field::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: calc(100% - 4px);
+  z-index: 30;
+  padding: 9px 11px;
+  border-radius: var(--radius-sm);
+  background: #0f172a;
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.18);
+  font-size: 12px;
+  line-height: 1.45;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(4px);
+  transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+  pointer-events: none;
+}
+
+.field:hover::after,
+.field:focus-within::after {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
 }
 
 .field-label {
@@ -606,7 +638,7 @@ select.field-input option {
   }
 
   .section {
-    padding: 20px 0 8px;
+    padding: 18px;
   }
 
   .section-grid {
